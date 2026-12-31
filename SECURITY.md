@@ -1,0 +1,2 @@
+# Security
+Do not disclose live exploit details, private visitor material or credentials in public issues. For a suspected vulnerability, use the optional private founder feedback at https://wonderatwill.space/play/desk#feedback or contact the published project contact privately. Avoid intrusive testing or production writes. The strictly authored read-only profile is https://wonderatwill.space/play/mcp/read. See https://wonderatwill.space/trust and https://wonderatwill.space/privacy for boundaries and limitations.

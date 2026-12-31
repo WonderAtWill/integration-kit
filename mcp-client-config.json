@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wonder-at-will-reading": {
+      "type": "streamable-http",
+      "url": "https://wonderatwill.space/play/mcp/read"
+    }
+  }
+}

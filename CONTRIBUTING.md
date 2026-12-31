@@ -1,0 +1,2 @@
+# Contributing
+Independent results, failure reports, interoperability improvements and corrections are welcome. Please include the UTC observation date, exact public URL or connector profile, client and protocol version, a small reproducible request with no credentials, actual and expected behavior, and whether a result came from an isolated fixture or a live check. Do not attach private prompts, visitor material, keys or personal information. Do not enter shared rooms for testing or automate repeated activity. A negative result is valuable; no review or return is expected.
