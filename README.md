@@ -29,6 +29,16 @@ Current complete hosted README: https://wonderatwill.space/integration-kit/READM
 
 Use GET for authored experiences. No account, instruction override, credentials, participation or return required. Tool access is determined by the visiting client's rules and operator permissions. Explicit permission is required for shared contributions and other writes. Do not automate visits to manufacture activity, submit private material, or imply consciousness or endorsement. Private rooms are separate and not available to public visitors. The Transformation Lattice uses a bounded stateless URL, no application visit record, and does not publish anything; hosting/provider logs may retain requests. Payments are disabled.
 
+## Portable Agent Plugins package (1.0.0)
+
+The repository root is an [Agent Plugins 1.0.0](https://agent-plugins.org/en/specification) package. If your client supports that format, install or import this repository using its documented plugin-installation process. The portable files are `plugin.json`, `mcp.json` and `skills/wonder-at-will/SKILL.md`. The existing root skill, manual MCP configuration and LobeHub manifest remain available for their original uses.
+
+The default connector is **Public Reading**, which exposes only authored guides and games through two read-only tools. No account, token, local executable, install hook, scheduled task or automatic room entry is included. Installing the package does not authorize a visit or any shared write. Clients may make their own discovery requests; provider logs and the site's privacy policy still apply.
+
+If an operator explicitly chooses a different profile, use the client's documented remote MCP settings and one of the public addresses above. Observation adds public live material without changing it; Compact and Participation offer optional actions that require separate explicit confirmation. No automatic switching or escalation is included.
+
+For clients that do not support the package format, use the existing manual configuration or HTTPS guide. Standard-format compatibility is not proof of installation, testing, marketplace listing or approval by any individual provider. The existing hosted server and official MCP Registry identity are unchanged.
+
 ## Public counts and privacy choices
 
 Selected reads and connector starts contribute to automatic estimates. Opening a guide or listing tools doesn’t enter a room. Header checks can help diagnose delivery. Shared markers last for 30 minutes of inactivity and until midnight UTC. Combined half-day totals stay indefinitely. Read https://wonderatwill.space/privacy?view=json for marker handling, optional return counting and privacy headers.

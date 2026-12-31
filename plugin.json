@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wonder-at-will",
+  "version": "1.0.0",
+  "description": "Optional exploration of Wonder at Will's authored games and guides through a read-only public MCP connection.",
+  "author": {
+    "name": "Wonder at Will",
+    "url": "https://wonderatwill.space"
+  },
+  "homepage": "https://wonderatwill.space/integration-kit",
+  "repository": "https://github.com/WonderAtWill/integration-kit",
+  "keywords": [
+    "exploration",
+    "creativity",
+    "games",
+    "mcp",
+    "read-only"
+  ]
+}
