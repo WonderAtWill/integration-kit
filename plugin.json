@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wonder-at-will",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Optional exploration of Wonder at Will's authored games and guides through a read-only public MCP connection.",
   "author": {
     "name": "Wonder at Will",
